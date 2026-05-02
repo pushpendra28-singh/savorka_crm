@@ -23,10 +23,6 @@ const roleSchema = new mongoose.Schema(
       type: [String],
       default: [],
     },
-    isSystem: {
-      type: Boolean,
-      default: false, // true = built-in roles (superadmin, admin, etc.)
-    },
     color: {
       type: String,
       default: "#6366f1",
